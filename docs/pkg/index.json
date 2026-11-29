@@ -145,7 +145,7 @@
   },
   "trip": {
     "urlchecker": 0,
-    "checktor": 14
+    "checktor": 13
   },
   "tripEstimation": {
     "urlchecker": 0,
@@ -156,8 +156,8 @@
     "checktor": 0
   },
   "vapour": {
-    "urlchecker": 1,
-    "checktor": 2
+    "urlchecker": 0,
+    "checktor": 0
   },
   "vaster": {
     "urlchecker": 0,

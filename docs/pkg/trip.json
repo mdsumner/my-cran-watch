@@ -1,22 +1,22 @@
 {
   "package": "trip",
-  "version": "1.10.0",
-  "updated": "2026-11-22",
+  "version": "1.10.1",
+  "updated": "2026-11-29",
   "sections": {
     "urlchecker": {
       "summary": "all URLs ok",
       "problems": []
     },
     "checktor": {
-      "summary": "14 opinion, 13 policy, 1 robustness",
+      "summary": "10 opinion, 12 policy, 1 robustness",
       "problems": [
         {
           "category": "code",
           "check": "tf_usage",
           "severity": "robustness",
           "file": "AllMethod.R",
-          "line": 542,
-          "location": "AllMethod.R:542",
+          "line": 543,
+          "location": "AllMethod.R:543",
           "message": "T/F usage check"
         },
         {
@@ -24,8 +24,8 @@
           "check": "print_cat_usage",
           "severity": "policy",
           "file": "AllMethod.R",
-          "line": 229,
-          "location": "AllMethod.R:229",
+          "line": 222,
+          "location": "AllMethod.R:222",
           "message": "Print/cat usage check"
         },
         {
@@ -33,8 +33,8 @@
           "check": "print_cat_usage",
           "severity": "policy",
           "file": "AllMethod.R",
-          "line": 531,
-          "location": "AllMethod.R:531",
+          "line": 532,
+          "location": "AllMethod.R:532",
           "message": "Print/cat usage check"
         },
         {
@@ -42,8 +42,8 @@
           "check": "print_cat_usage",
           "severity": "policy",
           "file": "AllMethod.R",
-          "line": 539,
-          "location": "AllMethod.R:539",
+          "line": 540,
+          "location": "AllMethod.R:540",
           "message": "Print/cat usage check"
         },
         {
@@ -51,8 +51,8 @@
           "check": "print_cat_usage",
           "severity": "policy",
           "file": "as.trip.R",
-          "line": 62,
-          "location": "as.trip.R:62",
+          "line": 64,
+          "location": "as.trip.R:64",
           "message": "Print/cat usage check"
         },
         {
@@ -69,8 +69,8 @@
           "check": "print_cat_usage",
           "severity": "policy",
           "file": "grid.R",
-          "line": 293,
-          "location": "grid.R:293",
+          "line": 301,
+          "location": "grid.R:301",
           "message": "Print/cat usage check"
         },
         {
@@ -126,14 +126,6 @@
           "line": 244,
           "location": "read.R:244",
           "message": "Print/cat usage check"
-        },
-        {
-          "category": "documentation",
-          "check": "value_tags",
-          "severity": "opinion",
-          "file": "trip.split.exact.Rd",
-          "location": "trip.split.exact.Rd",
-          "message": "Value tags check"
         },
         {
           "category": "documentation",
@@ -214,41 +206,9 @@
           "file": "tripGrid.Rd",
           "location": "tripGrid.Rd",
           "message": "Missing examples check"
-        },
-        {
-          "category": "documentation",
-          "check": "suggested_in_examples",
-          "severity": "policy",
-          "file": "cut.trip.Rd",
-          "location": "cut.trip.Rd: uses Suggested package 'lubridate' in \\examples without a guard",
-          "message": "Suggested-package examples check"
-        },
-        {
-          "category": "general",
-          "check": "urls",
-          "severity": "opinion",
-          "file": "README.md",
-          "location": "README.md: http://cranlogs.r-pkg.org/badges/trip (use https://)",
-          "message": "URLs check"
-        },
-        {
-          "category": "general",
-          "check": "urls",
-          "severity": "opinion",
-          "file": "readArgos.Rd",
-          "location": "readArgos.Rd: http://www.argos-system.org/manual. (use https://)",
-          "message": "URLs check"
-        },
-        {
-          "category": "general",
-          "check": "urls",
-          "severity": "opinion",
-          "file": "readArgos.Rd",
-          "location": "readArgos.Rd: http://www.cls.fr/manuel/html/chap4/chap4_4_8.htm (use https://)",
-          "message": "URLs check"
         }
       ],
-      "count": 14
+      "count": 13
     }
   }
 }

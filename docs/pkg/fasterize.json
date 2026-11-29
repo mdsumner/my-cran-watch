@@ -1,7 +1,7 @@
 {
   "package": "fasterize",
   "version": "1.1.0",
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "sections": {
     "urlchecker": {
       "summary": "4 URL problem(s)",
@@ -33,7 +33,7 @@
         {
           "url": "https://www.ecohealthalliance.org/",
           "status": "Error",
-          "message": "Timeout was reached [www.ecohealthalliance.org]:\nConnection timed out after 5002 milliseconds",
+          "message": "Timeout was reached [www.ecohealthalliance.org]:\nConnection timed out after 5000 milliseconds",
           "new": "",
           "from": "inst/doc/using-fasterize.html",
           "_row": "https://www.ecohealthalliance.org/"
