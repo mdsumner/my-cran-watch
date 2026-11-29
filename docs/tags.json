@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-26 21:27 UTC",
+  "checked": "2026-11-29 21:27 UTC",
   "packages": {
     "CCAMLRGIS": {
       "repo": "ccamlr/CCAMLRGIS",
@@ -464,12 +464,12 @@
     },
     "trip": {
       "repo": "Trackage/trip",
-      "version": "1.10.0",
-      "tag": "v1.10.0",
-      "url": "https://github.com/Trackage/trip/tree/v1.10.0",
+      "version": "1.10.1",
+      "tag": "v1.10.1",
+      "url": "https://github.com/Trackage/trip/tree/v1.10.1",
       "release": false,
       "newer": "v.9.0",
-      "tags": 13
+      "tags": 14
     },
     "tripEstimation": {
       "repo": "Trackage/tripEstimation",

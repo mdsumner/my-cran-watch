@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-26 21:27 UTC",
+  "checked": "2026-11-29 21:28 UTC",
   "packages": {
     "CCAMLRGIS": {
       "name": "r-ccamlrgis",
@@ -407,7 +407,7 @@
     },
     "trip": {
       "name": "r-trip",
-      "version": "1.10.0",
+      "version": "1.10.1",
       "conda": null,
       "prs": []
     },
