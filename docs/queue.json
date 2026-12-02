@@ -1,5 +1,5 @@
 {
-  "changed": "2026-12-01 21:33 UTC",
+  "changed": "2026-12-02 21:34 UTC",
   "source": "https://cran.r-project.org/incoming/",
   "entries": [
     {
@@ -11,6 +11,15 @@
       "url": "https://cran.r-project.org/incoming/newbies/",
       "new": true,
       "first_seen": "2026-11-13 19:15"
+    },
+    {
+      "package": "sf",
+      "version": "1.1-4",
+      "folder": "recheck",
+      "subfolder": "",
+      "modified": "2026-12-02 15:33",
+      "url": "https://cran.r-project.org/incoming/recheck/",
+      "first_seen": "2026-12-01 15:25"
     },
     {
       "package": "sf",
