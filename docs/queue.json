@@ -1,5 +1,5 @@
 {
-  "changed": "2026-12-02 21:34 UTC",
+  "changed": "2026-12-03 21:32 UTC",
   "source": "https://cran.r-project.org/incoming/",
   "entries": [
     {
@@ -13,24 +13,6 @@
       "first_seen": "2026-11-13 19:15"
     },
     {
-      "package": "sf",
-      "version": "1.1-4",
-      "folder": "recheck",
-      "subfolder": "",
-      "modified": "2026-12-02 15:33",
-      "url": "https://cran.r-project.org/incoming/recheck/",
-      "first_seen": "2026-12-01 15:25"
-    },
-    {
-      "package": "sf",
-      "version": "1.1-4",
-      "folder": "waiting",
-      "subfolder": "",
-      "modified": "2026-12-01 15:25",
-      "url": "https://cran.r-project.org/incoming/waiting/",
-      "first_seen": "2026-12-01 15:25"
-    },
-    {
       "package": "terra",
       "version": "1.9-62",
       "folder": "pending",
@@ -40,5 +22,22 @@
       "first_seen": "2026-11-25 18:13"
     }
   ],
-  "exits": []
+  "exits": [
+    {
+      "package": "sf",
+      "version": "1.1-4",
+      "folder": "recheck",
+      "first_seen": "2026-12-01 15:25",
+      "left": "2026-12-03 21:32 UTC",
+      "outcome": "published"
+    },
+    {
+      "package": "sf",
+      "version": "1.1-4",
+      "folder": "waiting",
+      "first_seen": "2026-12-01 15:25",
+      "left": "2026-12-03 21:32 UTC",
+      "outcome": "published"
+    }
+  ]
 }

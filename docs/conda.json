@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30 21:28 UTC",
+  "checked": "2026-12-03 21:32 UTC",
   "packages": {
     "CCAMLRGIS": {
       "name": "r-ccamlrgis",
@@ -279,10 +279,10 @@
     },
     "sf": {
       "name": "r-sf",
-      "version": "1.1-3",
+      "version": "1.1-4",
       "conda": "1.1_3",
       "url": "https://github.com/conda-forge/r-sf-feedstock",
-      "behind": false
+      "behind": true
     },
     "sfdct": {
       "name": "r-sfdct",
