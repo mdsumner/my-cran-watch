@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03 21:32 UTC",
+  "checked": "2026-12-04 21:28 UTC",
   "packages": {
     "CCAMLRGIS": {
       "name": "r-ccamlrgis",
@@ -344,9 +344,9 @@
     "stars": {
       "name": "r-stars",
       "version": "0.7-4",
-      "conda": "0.7_3",
+      "conda": "0.7_4",
       "url": "https://github.com/conda-forge/r-stars-feedstock",
-      "behind": true
+      "behind": false
     },
     "tabularaster": {
       "name": "r-tabularaster",
