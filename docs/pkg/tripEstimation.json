@@ -1,11 +1,20 @@
 {
   "package": "tripEstimation",
   "version": "0.0-46",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "sections": {
     "urlchecker": {
-      "summary": "all URLs ok",
-      "problems": []
+      "summary": "1 URL problem(s)",
+      "problems": [
+        {
+          "url": "https://gml.noaa.gov/grad/solcalc/azel.html",
+          "status": "Error",
+          "message": "Timeout was reached [gml.noaa.gov]:\nConnection timed out after 5002 milliseconds",
+          "new": "",
+          "from": "man/elevation.Rd, man/julday.Rd, man/solar.Rd",
+          "_row": "https://gml.noaa.gov/grad/solcalc/azel.html"
+        }
+      ]
     },
     "checktor": {
       "summary": "16 opinion, 24 policy",

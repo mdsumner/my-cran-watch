@@ -1,11 +1,20 @@
 {
   "package": "trip",
   "version": "1.10.1",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "sections": {
     "urlchecker": {
-      "summary": "all URLs ok",
-      "problems": []
+      "summary": "1 URL problem(s)",
+      "problems": [
+        {
+          "url": "https://www.argos-system.org/",
+          "status": "Error",
+          "message": "Timeout was reached [www.argos-system.org]:\nConnection timed out after 5002 milliseconds",
+          "new": "",
+          "from": "inst/doc/trip-rationale.html",
+          "_row": "https://www.argos-system.org/"
+        }
+      ]
     },
     "checktor": {
       "summary": "10 opinion, 12 policy, 1 robustness",

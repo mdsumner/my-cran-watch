@@ -44,7 +44,7 @@
     "checktor": 0
   },
   "geojson": {
-    "urlchecker": 1,
+    "urlchecker": 0,
     "checktor": 8
   },
   "ggpolypath": {
@@ -56,7 +56,7 @@
     "checktor": 0
   },
   "graticule": {
-    "urlchecker": 2,
+    "urlchecker": 1,
     "checktor": 7
   },
   "grout": {
@@ -144,11 +144,11 @@
     "checktor": 0
   },
   "trip": {
-    "urlchecker": 0,
+    "urlchecker": 1,
     "checktor": 13
   },
   "tripEstimation": {
-    "urlchecker": 0,
+    "urlchecker": 1,
     "checktor": 24
   },
   "unjoin": {
