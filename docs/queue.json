@@ -1,5 +1,5 @@
 {
-  "changed": "2026-12-05 21:27 UTC",
+  "changed": "2026-12-11 01:33 UTC",
   "source": "https://cran.r-project.org/incoming/",
   "entries": [
     {
@@ -22,22 +22,5 @@
       "first_seen": "2026-11-25 18:13"
     }
   ],
-  "exits": [
-    {
-      "package": "sf",
-      "version": "1.1-4",
-      "folder": "recheck",
-      "first_seen": "2026-12-01 15:25",
-      "left": "2026-12-03 21:32 UTC",
-      "outcome": "published"
-    },
-    {
-      "package": "sf",
-      "version": "1.1-4",
-      "folder": "waiting",
-      "first_seen": "2026-12-01 15:25",
-      "left": "2026-12-03 21:32 UTC",
-      "outcome": "published"
-    }
-  ]
+  "exits": []
 }
