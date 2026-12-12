@@ -1,17 +1,7 @@
 {
-  "changed": "2026-12-11 01:33 UTC",
+  "changed": "2026-12-12 21:29 UTC",
   "source": "https://cran.r-project.org/incoming/",
   "entries": [
-    {
-      "package": "laridae",
-      "version": "0.1.0",
-      "folder": "KL",
-      "subfolder": "",
-      "modified": "2026-11-13 19:15",
-      "url": "https://cran.r-project.org/incoming/KL/",
-      "new": true,
-      "first_seen": "2026-11-13 19:15"
-    },
     {
       "package": "terra",
       "version": "1.9-62",
@@ -22,5 +12,14 @@
       "first_seen": "2026-11-25 18:13"
     }
   ],
-  "exits": []
+  "exits": [
+    {
+      "package": "laridae",
+      "version": "0.1.0",
+      "folder": "KL",
+      "first_seen": "2026-11-13 19:15",
+      "left": "2026-12-12 21:29 UTC",
+      "outcome": "published"
+    }
+  ]
 }
