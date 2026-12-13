@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03 21:32 UTC",
+  "checked": "2026-12-13 21:29 UTC",
   "packages": {
     "CCAMLRGIS": {
       "repo": "ccamlr/CCAMLRGIS",
@@ -199,6 +199,14 @@
       "url": "https://github.com/hypertidy/grout/tree/v0.1.0",
       "release": false,
       "tags": 1
+    },
+    "laridae": {
+      "repo": "hypertidy/laridae",
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "url": "https://github.com/hypertidy/laridae/releases/tag/v0.1.0",
+      "release": true,
+      "tags": 3
     },
     "lazysf": {
       "repo": "hypertidy/lazysf",

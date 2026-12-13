@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04 21:28 UTC",
+  "checked": "2026-12-13 21:29 UTC",
   "packages": {
     "CCAMLRGIS": {
       "name": "r-ccamlrgis",
@@ -169,6 +169,12 @@
     },
     "grout": {
       "name": "r-grout",
+      "version": "0.1.0",
+      "conda": null,
+      "prs": []
+    },
+    "laridae": {
+      "name": "r-laridae",
       "version": "0.1.0",
       "conda": null,
       "prs": []
