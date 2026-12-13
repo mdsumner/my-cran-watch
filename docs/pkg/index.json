@@ -24,7 +24,7 @@
     "checktor": 0
   },
   "crsmeta": {
-    "urlchecker": 2,
+    "urlchecker": 3,
     "checktor": 0
   },
   "decido": {
@@ -144,11 +144,11 @@
     "checktor": 0
   },
   "trip": {
-    "urlchecker": 1,
+    "urlchecker": 0,
     "checktor": 13
   },
   "tripEstimation": {
-    "urlchecker": 1,
+    "urlchecker": 0,
     "checktor": 24
   },
   "unjoin": {
@@ -186,5 +186,9 @@
   "bigcurve": {
     "urlchecker": 0,
     "checktor": 0
+  },
+  "laridae": {
+    "urlchecker": 0,
+    "checktor": 5
   }
 }

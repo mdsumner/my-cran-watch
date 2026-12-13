@@ -1,0 +1,69 @@
+{
+  "package": "laridae",
+  "version": "0.1.0",
+  "updated": "2026-12-13",
+  "sections": {
+    "urlchecker": {
+      "summary": "all URLs ok",
+      "problems": []
+    },
+    "checktor": {
+      "summary": "1 opinion, 5 robustness",
+      "problems": [
+        {
+          "category": "description",
+          "check": "acronyms",
+          "severity": "opinion",
+          "location": "CGAL",
+          "message": "Acronyms check"
+        },
+        {
+          "category": "documentation",
+          "check": "example_tf_usage",
+          "severity": "robustness",
+          "file": "laridae.Rmd",
+          "line": 41,
+          "location": "vignette laridae.Rmd:41",
+          "message": "Example T/F usage check"
+        },
+        {
+          "category": "documentation",
+          "check": "example_tf_usage",
+          "severity": "robustness",
+          "file": "laridae.Rmd",
+          "line": 45,
+          "location": "vignette laridae.Rmd:45",
+          "message": "Example T/F usage check"
+        },
+        {
+          "category": "documentation",
+          "check": "example_tf_usage",
+          "severity": "robustness",
+          "file": "laridae.Rmd",
+          "line": 46,
+          "location": "vignette laridae.Rmd:46",
+          "message": "Example T/F usage check"
+        },
+        {
+          "category": "documentation",
+          "check": "example_tf_usage",
+          "severity": "robustness",
+          "file": "laridae.Rmd",
+          "line": 50,
+          "location": "vignette laridae.Rmd:50",
+          "message": "Example T/F usage check"
+        },
+        {
+          "category": "documentation",
+          "check": "example_tf_usage",
+          "severity": "robustness",
+          "file": "laridae.Rmd",
+          "line": 51,
+          "location": "vignette laridae.Rmd:51",
+          "message": "Example T/F usage check"
+        }
+      ],
+      "count": 5
+    }
+  }
+}
