@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 21:32 UTC",
+  "generated": "2026-12-15 01:34 UTC",
   "repo": "mdsumner/my-cran-watch",
   "packages": [
     {
@@ -8,8 +8,8 @@
       "ref": "main",
       "issue": 118,
       "cran_version": "0.1.1",
-      "updated": "2026-12-14 21:31 UTC",
-      "sha": "929b98a88443fb5802a8cd80d8f1722aa5fc353e",
+      "updated": "2026-12-15 01:34 UTC",
+      "sha": "39c99e3a8400563e89c3d4b77e948297ff9544ac",
       "version": "0.1.1.9000",
       "published": false,
       "ci": {
@@ -18,8 +18,8 @@
       },
       "checks": {
         "checktor": {
-          "summary": "1 opinion, 5 robustness",
-          "count": 5
+          "summary": "1 opinion, 12 robustness",
+          "count": 12
         },
         "urlchecker": {
           "summary": "all URLs ok",
@@ -28,7 +28,7 @@
       },
       "builders": [],
       "stage": "preparing",
-      "comment": "<!-- my-cran-watch:release-status -->\n**laridae 0.1.1.9000** from `hypertidy/laridae@main` (929b98a), CRAN has 0.1.1. Stage: **preparing**.\n\n| step | result |\n|---|---|\n| GitHub CI | 5 checks passed |\n| checktor | 1 opinion, 5 robustness |\n| urlchecker | all URLs ok |\n| win-builder | paste the results link here |\n| mac-builder | paste the results link here |\n| CRAN | not submitted |\n\nPaste win-builder or mac-builder results links in a comment and they are picked up.\nUpdated 2026-12-14 21:31 UTC. [Release board](https://mdsumner.github.io/my-cran-watch/releases.html)"
+      "comment": "<!-- my-cran-watch:release-status -->\n**laridae 0.1.1.9000** from `hypertidy/laridae@main` (39c99e3), CRAN has 0.1.1. Stage: **preparing**.\n\n| step | result |\n|---|---|\n| GitHub CI | 5 checks passed |\n| checktor | 1 opinion, 12 robustness |\n| urlchecker | all URLs ok |\n| win-builder | paste the results link here |\n| mac-builder | paste the results link here |\n| CRAN | not submitted |\n\nPaste win-builder or mac-builder results links in a comment and they are picked up.\nUpdated 2026-12-15 01:34 UTC. [Release board](https://mdsumner.github.io/my-cran-watch/releases.html)"
     }
   ]
 }
