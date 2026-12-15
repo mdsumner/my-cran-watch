@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14 21:30 UTC",
+  "checked": "2026-12-15 21:32 UTC",
   "packages": {
     "CCAMLRGIS": {
       "name": "r-ccamlrgis",
@@ -362,7 +362,7 @@
     },
     "terra": {
       "name": "r-terra",
-      "version": "1.9-60",
+      "version": "1.9-62",
       "conda": "1.9_50",
       "url": "https://github.com/conda-forge/r-terra-feedstock",
       "behind": true
@@ -457,10 +457,10 @@
     },
     "ximage": {
       "name": "r-ximage",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "conda": "0.1.0",
       "url": "https://github.com/conda-forge/r-ximage-feedstock",
-      "behind": false
+      "behind": true
     },
     "xyt": {
       "name": "r-xyt",

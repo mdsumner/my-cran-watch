@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14 21:29 UTC",
+  "checked": "2026-12-15 21:31 UTC",
   "packages": {
     "CCAMLRGIS": {
       "repo": "ccamlr/CCAMLRGIS",
@@ -408,10 +408,9 @@
     },
     "terra": {
       "repo": "rspatial/terra",
-      "version": "1.9-60",
-      "tag": "1.9-60",
-      "url": "https://github.com/rspatial/terra/tree/1.9-60",
-      "release": false,
+      "version": "1.9-62",
+      "tag": null,
+      "url": "https://github.com/rspatial/terra/tags",
       "tags": 20
     },
     "textures": {
@@ -521,16 +520,16 @@
     "wkpool": {
       "repo": "hypertidy/wkpool",
       "version": "0.5.0",
-      "tag": null,
-      "url": "https://github.com/hypertidy/wkpool/tags",
-      "tags": 2
+      "tag": "v0.5.0",
+      "url": "https://github.com/hypertidy/wkpool/tree/v0.5.0",
+      "release": false,
+      "tags": 3
     },
     "ximage": {
       "repo": "hypertidy/ximage",
-      "version": "0.1.0",
-      "tag": "v0.1.0",
-      "url": "https://github.com/hypertidy/ximage/tree/v0.1.0",
-      "release": false,
+      "version": "0.2.0",
+      "tag": null,
+      "url": "https://github.com/hypertidy/ximage/tags",
       "tags": 1
     },
     "xyt": {
