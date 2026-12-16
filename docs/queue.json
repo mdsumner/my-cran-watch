@@ -1,5 +1,5 @@
 {
-  "changed": "2026-12-15 21:31 UTC",
+  "changed": "2026-12-16 21:27 UTC",
   "source": "https://cran.r-project.org/incoming/",
   "entries": [
     {
@@ -11,6 +11,15 @@
       "url": "https://cran.r-project.org/incoming/newbies/",
       "new": true,
       "first_seen": "2026-12-13 12:17"
+    },
+    {
+      "package": "terra",
+      "version": "1.9-67",
+      "folder": "waiting",
+      "subfolder": "",
+      "modified": "2026-12-16 09:55",
+      "url": "https://cran.r-project.org/incoming/waiting/",
+      "first_seen": "2026-12-16 09:55"
     }
   ],
   "exits": [
@@ -20,14 +29,6 @@
       "folder": "KL",
       "first_seen": "2026-11-13 19:15",
       "left": "2026-12-12 21:29 UTC",
-      "outcome": "published"
-    },
-    {
-      "package": "terra",
-      "version": "1.9-62",
-      "folder": "pending",
-      "first_seen": "2026-11-25 18:13",
-      "left": "2026-12-15 21:31 UTC",
       "outcome": "published"
     }
   ]

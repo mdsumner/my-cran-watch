@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15 21:31 UTC",
+  "checked": "2026-12-16 21:27 UTC",
   "packages": {
     "CCAMLRGIS": {
       "repo": "ccamlr/CCAMLRGIS",
@@ -409,9 +409,11 @@
     "terra": {
       "repo": "rspatial/terra",
       "version": "1.9-62",
-      "tag": null,
-      "url": "https://github.com/rspatial/terra/tags",
-      "tags": 20
+      "tag": "1.9-62",
+      "url": "https://github.com/rspatial/terra/tree/1.9-62",
+      "release": false,
+      "newer": "1.9-66",
+      "tags": 22
     },
     "textures": {
       "repo": "hypertidy/textures",
