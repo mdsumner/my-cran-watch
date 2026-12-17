@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15 21:31 UTC",
+  "checked": "2026-12-17 21:27 UTC",
   "source": "https://cran.r-project.org/src/contrib/",
   "packages": {
     "CCAMLRGIS": {
@@ -223,8 +223,8 @@
       "published": "2023-11-01 07:10"
     },
     "terra": {
-      "version": "1.9-62",
-      "published": "2026-12-15 20:40"
+      "version": "1.9-67",
+      "published": "2026-12-17 09:00"
     },
     "textures": {
       "version": "0.1.0",
