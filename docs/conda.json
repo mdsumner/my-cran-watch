@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15 21:32 UTC",
+  "checked": "2026-12-17 01:27 UTC",
   "packages": {
     "CCAMLRGIS": {
       "name": "r-ccamlrgis",
@@ -458,9 +458,9 @@
     "ximage": {
       "name": "r-ximage",
       "version": "0.2.0",
-      "conda": "0.1.0",
+      "conda": "0.2.0",
       "url": "https://github.com/conda-forge/r-ximage-feedstock",
-      "behind": true
+      "behind": false
     },
     "xyt": {
       "name": "r-xyt",
