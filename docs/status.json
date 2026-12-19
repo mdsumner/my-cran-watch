@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13 19:19 UTC",
+  "generated": "2026-12-19 19:18 UTC",
   "repo": "mdsumner/my-cran-watch",
   "packages": [
     {
@@ -203,9 +203,9 @@
       "version": "0.2.0",
       "published": "2026-11-18 10:00:15 UTC",
       "repo": "hypertidy/cdtr",
-      "worst": "ERROR",
+      "worst": "OK",
       "flavors": {
-        "r-devel-linux-x86_64-debian-clang": "ERROR",
+        "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
         "r-devel-linux-x86_64-fedora-clang": "OK",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
@@ -221,17 +221,7 @@
       },
       "universe": "ok",
       "universe_url": "https://hypertidy.r-universe.dev/cdtr",
-      "conditions": [
-        {
-          "key": "cdtr|checks",
-          "package": "cdtr",
-          "kind": "checks",
-          "status": "ERROR",
-          "lifecycle": "observed",
-          "issue": null,
-          "first_seen": "2026-12-13"
-        }
-      ]
+      "conditions": []
     },
     {
       "package": "ceramic",
@@ -598,31 +588,26 @@
     {
       "package": "laridae",
       "role": "maintainer",
-      "version": "0.1.0",
-      "published": "2026-12-12 09:50:02 UTC",
+      "version": "0.1.1",
+      "published": "2026-12-14 08:10:12 UTC",
       "repo": "hypertidy/laridae",
       "worst": "OK",
       "flavors": {
+        "r-devel-linux-x86_64-debian-clang": "OK",
+        "r-devel-linux-x86_64-debian-gcc": "OK",
         "r-devel-linux-x86_64-fedora-clang": "OK",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
+        "r-devel-windows-x86_64": "OK",
         "r-release-macos-arm64": "OK",
         "r-release-macos-x86_64": "OK",
+        "r-release-windows-x86_64": "OK",
         "r-oldrel-macos-arm64": "OK",
-        "r-oldrel-macos-x86_64": "OK"
+        "r-oldrel-macos-x86_64": "OK",
+        "r-oldrel-windows-x86_64": "OK"
       },
       "universe": "ok",
       "universe_url": "https://hypertidy.r-universe.dev/laridae",
-      "conditions": [
-        {
-          "key": "laridae|deadline",
-          "package": "laridae",
-          "kind": "deadline",
-          "status": "DEADLINE",
-          "lifecycle": "active",
-          "issue": "https://github.com/mdsumner/my-cran-watch/issues/132",
-          "first_seen": "2026-12-13"
-        }
-      ]
+      "conditions": []
     },
     {
       "package": "lazysf",
@@ -1423,8 +1408,8 @@
     {
       "package": "ximage",
       "role": "maintainer",
-      "version": "0.1.0",
-      "published": "2026-07-21 10:40:02 UTC",
+      "version": "0.2.0",
+      "published": "2026-12-15 05:30:02 UTC",
       "repo": "hypertidy/ximage",
       "worst": "OK",
       "flavors": {
@@ -1537,15 +1522,15 @@
     {
       "package": "terra",
       "role": "interest",
-      "version": "1.9-60",
-      "published": "2026-11-20 17:10:02 UTC",
+      "version": "1.9-67",
+      "published": "2026-12-17 08:00:02 UTC",
       "repo": "rspatial/terra",
-      "worst": "ERROR",
+      "worst": "OK",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "ERROR",
-        "r-devel-linux-x86_64-fedora-gcc": "ERROR",
+        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
         "r-release-linux-x86_64": "OK",
@@ -1558,17 +1543,7 @@
       },
       "universe": null,
       "universe_url": null,
-      "conditions": [
-        {
-          "key": "terra|checks",
-          "package": "terra",
-          "kind": "checks",
-          "status": "ERROR",
-          "lifecycle": "observed",
-          "issue": null,
-          "first_seen": "2026-11-25"
-        }
-      ]
+      "conditions": []
     },
     {
       "package": "wk",
@@ -1970,25 +1945,44 @@
       "version": "0.3.1",
       "published": "2019-06-28 16:20:03 UTC",
       "repo": "milesmcbain/slippymath",
-      "worst": "OK",
+      "worst": "ERROR",
       "flavors": {
-        "r-devel-linux-x86_64-debian-clang": "OK",
-        "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
-        "r-devel-linux-x86_64-fedora-gcc": "OK",
+        "r-devel-linux-x86_64-debian-clang": "ERROR",
+        "r-devel-linux-x86_64-debian-gcc": "ERROR",
+        "r-devel-linux-x86_64-fedora-clang": "ERROR",
+        "r-devel-linux-x86_64-fedora-gcc": "ERROR",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
         "r-release-linux-x86_64": "OK",
         "r-release-macos-arm64": "OK",
         "r-release-macos-x86_64": "OK",
-        "r-release-windows-x86_64": "OK",
+        "r-release-windows-x86_64": "ERROR",
         "r-oldrel-macos-arm64": "OK",
         "r-oldrel-macos-x86_64": "OK",
-        "r-oldrel-windows-x86_64": "OK"
+        "r-oldrel-windows-x86_64": "ERROR"
       },
       "universe": null,
       "universe_url": null,
-      "conditions": []
+      "conditions": [
+        {
+          "key": "slippymath|checks",
+          "package": "slippymath",
+          "kind": "checks",
+          "status": "ERROR",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-19"
+        },
+        {
+          "key": "slippymath|deadline",
+          "package": "slippymath",
+          "kind": "deadline",
+          "status": "DEADLINE",
+          "lifecycle": "active",
+          "issue": null,
+          "first_seen": "2026-12-19"
+        }
+      ]
     },
     {
       "package": "sp",
@@ -2285,6 +2279,15 @@
       "lifecycle": "active",
       "issue": null,
       "first_seen": "2026-12-13"
+    },
+    {
+      "key": "gdal-r-ci#110|canary",
+      "package": "gdal-r-ci#110",
+      "kind": "canary",
+      "status": "CANARY",
+      "lifecycle": "active",
+      "issue": null,
+      "first_seen": "2026-12-19"
     }
   ]
 }
