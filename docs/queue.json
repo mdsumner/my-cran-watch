@@ -1,16 +1,7 @@
 {
-  "changed": "2026-12-18 21:28 UTC",
+  "changed": "2026-12-19 01:27 UTC",
   "source": "https://cran.r-project.org/incoming/",
   "entries": [
-    {
-      "package": "fasterize",
-      "version": "2.0.0",
-      "folder": "recheck",
-      "subfolder": "",
-      "modified": "2026-12-18 07:20",
-      "url": "https://cran.r-project.org/incoming/recheck/",
-      "first_seen": "2026-12-18 07:20"
-    },
     {
       "package": "tabularberg",
       "version": "0.2.0",
@@ -23,6 +14,14 @@
     }
   ],
   "exits": [
+    {
+      "package": "fasterize",
+      "version": "2.0.0",
+      "folder": "recheck",
+      "first_seen": "2026-12-18 07:20",
+      "left": "2026-12-19 01:27 UTC",
+      "outcome": "archived"
+    },
     {
       "package": "laridae",
       "version": "0.1.0",
