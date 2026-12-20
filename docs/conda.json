@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20 01:27 UTC",
+  "checked": "2026-12-20 21:29 UTC",
   "packages": {
     "CCAMLRGIS": {
       "name": "r-ccamlrgis",
@@ -105,9 +105,9 @@
     "fasterize": {
       "name": "r-fasterize",
       "version": "2.0.0",
-      "conda": "1.1.0",
+      "conda": "2.0.0",
       "url": "https://github.com/conda-forge/r-fasterize-feedstock",
-      "behind": true
+      "behind": false
     },
     "fortunes": {
       "name": "r-fortunes",
