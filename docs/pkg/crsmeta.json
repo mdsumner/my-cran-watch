@@ -1,10 +1,10 @@
 {
   "package": "crsmeta",
   "version": "0.3.0",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "sections": {
     "urlchecker": {
-      "summary": "3 URL problem(s)",
+      "summary": "2 URL problem(s)",
       "problems": [
         {
           "url": "http://docs.opengeospatial.org/is/12-063r5/12-063r5.html",
@@ -13,14 +13,6 @@
           "new": "https://docs.ogc.org/is/12-063r5/12-063r5.html",
           "from": "DESCRIPTION, man/crs_wkt2.Rd, man/crsmeta-package.Rd",
           "_row": "http://docs.opengeospatial.org/is/12-063r5/12-063r5.html"
-        },
-        {
-          "url": "http://www.epsg.org/",
-          "status": "Error",
-          "message": "Timeout was reached [epsg.org]:\nOperation timed out after 5144 milliseconds with 0 bytes received",
-          "new": "",
-          "from": "DESCRIPTION, man/crs_epsg.Rd, man/crsmeta-package.Rd",
-          "_row": "http://www.epsg.org/"
         },
         {
           "url": "https://www.tidyverse.org/lifecycle/#maturing",

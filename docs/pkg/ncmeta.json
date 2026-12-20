@@ -1,11 +1,20 @@
 {
   "package": "ncmeta",
   "version": "0.5.0",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "sections": {
     "urlchecker": {
-      "summary": "all URLs ok",
-      "problems": []
+      "summary": "1 URL problem(s)",
+      "problems": [
+        {
+          "url": "https://trac.osgeo.org/gdal/wiki/NetCDF_ProjectionTestingStatus",
+          "status": "200",
+          "message": "OK",
+          "new": "https://gdal.org",
+          "from": "man/nc_gm_to_prj.Rd, man/nc_prj_to_gridmapping.Rd",
+          "_row": "https://trac.osgeo.org/gdal/wiki/NetCDF_ProjectionTestingStatus"
+        }
+      ]
     },
     "checktor": {
       "summary": "no findings",

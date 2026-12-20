@@ -24,7 +24,7 @@
     "checktor": 0
   },
   "crsmeta": {
-    "urlchecker": 3,
+    "urlchecker": 2,
     "checktor": 0
   },
   "decido": {
@@ -36,7 +36,7 @@
     "checktor": 0
   },
   "fasterize": {
-    "urlchecker": 4,
+    "urlchecker": 0,
     "checktor": 0
   },
   "geographiclib": {
@@ -44,7 +44,7 @@
     "checktor": 0
   },
   "geojson": {
-    "urlchecker": 0,
+    "urlchecker": 1,
     "checktor": 8
   },
   "ggpolypath": {
@@ -68,7 +68,7 @@
     "checktor": 0
   },
   "ncmeta": {
-    "urlchecker": 0,
+    "urlchecker": 1,
     "checktor": 0
   },
   "orsifronts": {
