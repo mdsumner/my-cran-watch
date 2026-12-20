@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17 21:28 UTC",
+  "checked": "2026-12-20 01:27 UTC",
   "packages": {
     "CCAMLRGIS": {
       "name": "r-ccamlrgis",
@@ -104,10 +104,10 @@
     },
     "fasterize": {
       "name": "r-fasterize",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "conda": "1.1.0",
       "url": "https://github.com/conda-forge/r-fasterize-feedstock",
-      "behind": false
+      "behind": true
     },
     "fortunes": {
       "name": "r-fortunes",
@@ -432,9 +432,9 @@
     "vapour": {
       "name": "r-vapour",
       "version": "0.20.0",
-      "conda": "0.16.0",
+      "conda": "0.20.0",
       "url": "https://github.com/conda-forge/r-vapour-feedstock",
-      "behind": true
+      "behind": false
     },
     "vaster": {
       "name": "r-vaster",

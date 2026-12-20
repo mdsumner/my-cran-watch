@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17 21:27 UTC",
+  "checked": "2026-12-20 01:27 UTC",
   "packages": {
     "CCAMLRGIS": {
       "repo": "ccamlr/CCAMLRGIS",
@@ -124,11 +124,11 @@
     },
     "fasterize": {
       "repo": "ecohealthalliance/fasterize",
-      "version": "1.1.0",
-      "tag": "v1.1.0",
-      "url": "https://github.com/ecohealthalliance/fasterize/tree/v1.1.0",
-      "release": false,
-      "tags": 3
+      "version": "2.0.0",
+      "tag": "v2.0.0",
+      "url": "https://github.com/hypertidy/fasterize/releases/tag/v2.0.0",
+      "release": true,
+      "tags": 4
     },
     "gdalraster": {
       "repo": "firelab/gdalraster",
