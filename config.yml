@@ -17,9 +17,8 @@ author_names:
   - Michael Sumner
   - Michael D. Sumner
   - Michael D Sumner
-
+  - Michael Damien Sumner
 author_exclude: []
-  - Michael David Sumner
 
 # GitHub identity used in commit messages and issue assignment.
 github_user: mdsumner
@@ -60,7 +59,6 @@ watch:
   - sedonadb
   - ggsql
   - pizzarr
-
 #  - package: sf
 #    role: contribute
 #  - package: terra
