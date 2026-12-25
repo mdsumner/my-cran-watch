@@ -1,5 +1,5 @@
 {
-  "changed": "2026-12-20 01:27 UTC",
+  "changed": "2026-12-25 01:27 UTC",
   "source": "https://cran.r-project.org/incoming/",
   "entries": [
     {
@@ -20,14 +20,6 @@
       "folder": "waiting",
       "first_seen": "2026-12-19 11:20",
       "left": "2026-12-20 01:27 UTC",
-      "outcome": "published"
-    },
-    {
-      "package": "terra",
-      "version": "1.9-67",
-      "folder": "waiting",
-      "first_seen": "2026-12-16 09:55",
-      "left": "2026-12-17 21:27 UTC",
       "outcome": "published"
     }
   ]
