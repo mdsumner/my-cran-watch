@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19 19:18 UTC",
+  "generated": "2026-12-25 19:18 UTC",
   "repo": "mdsumner/my-cran-watch",
   "packages": [
     {
@@ -343,11 +343,11 @@
       "version": "0.1.0",
       "published": "2026-07-17 12:50:24 UTC",
       "repo": "hypertidy/dsn",
-      "worst": "OK",
+      "worst": "NOTE",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -361,19 +361,29 @@
       },
       "universe": "ok",
       "universe_url": "https://hypertidy.r-universe.dev/dsn",
-      "conditions": []
+      "conditions": [
+        {
+          "key": "dsn|checks",
+          "package": "dsn",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     {
       "package": "fasterize",
       "role": "maintainer",
-      "version": "1.1.0",
-      "published": "2024-10-01 13:30:02 UTC",
+      "version": "2.0.0",
+      "published": "2026-12-19 23:10:19 UTC",
       "repo": "ecohealthalliance/fasterize",
-      "worst": "OK",
+      "worst": "NOTE",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -387,7 +397,26 @@
       },
       "universe": "ok",
       "universe_url": "https://hypertidy.r-universe.dev/fasterize",
-      "conditions": []
+      "conditions": [
+        {
+          "key": "fasterize|checks",
+          "package": "fasterize",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        },
+        {
+          "key": "fasterize|metadata",
+          "package": "fasterize",
+          "kind": "metadata",
+          "status": "DRIFT",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     {
       "package": "geographiclib",
@@ -494,6 +523,15 @@
           "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-07-27"
+        },
+        {
+          "key": "ggpolypath|revdeps",
+          "package": "ggpolypath",
+          "kind": "revdeps",
+          "status": "REVDEP",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
         }
       ]
     },
@@ -598,6 +636,8 @@
         "r-devel-linux-x86_64-fedora-clang": "OK",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
+        "r-patched-linux-x86_64": "OK",
+        "r-release-linux-x86_64": "OK",
         "r-release-macos-arm64": "OK",
         "r-release-macos-x86_64": "OK",
         "r-release-windows-x86_64": "OK",
@@ -765,11 +805,11 @@
       "version": "0.7.0",
       "published": "2026-07-10 07:10:02 UTC",
       "repo": "hypertidy/PROJ",
-      "worst": "OK",
+      "worst": "NOTE",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -783,7 +823,17 @@
       },
       "universe": "ok",
       "universe_url": "https://hypertidy.r-universe.dev/PROJ",
-      "conditions": []
+      "conditions": [
+        {
+          "key": "PROJ|checks",
+          "package": "PROJ",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     {
       "package": "quadmesh",
@@ -1226,7 +1276,7 @@
         "r-oldrel-windows-x86_64": "OK"
       },
       "universe": "ok",
-      "universe_url": "https://Trackage.r-universe.dev/traipse",
+      "universe_url": "https://australianantarcticdivision.r-universe.dev/traipse",
       "conditions": []
     },
     {
@@ -1349,11 +1399,11 @@
       "version": "0.6.0",
       "published": "2026-03-10 11:50:02 UTC",
       "repo": "hypertidy/vaster",
-      "worst": "OK",
+      "worst": "NOTE",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -1376,6 +1426,15 @@
           "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-10-19"
+        },
+        {
+          "key": "vaster|checks",
+          "package": "vaster",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
         }
       ]
     },
@@ -1463,11 +1522,11 @@
       "version": "2.7.0",
       "published": "2026-09-22 19:00:02 UTC",
       "repo": "firelab/gdalraster",
-      "worst": "OK",
+      "worst": "NOTE",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -1481,7 +1540,17 @@
       },
       "universe": null,
       "universe_url": null,
-      "conditions": []
+      "conditions": [
+        {
+          "key": "gdalraster|checks",
+          "package": "gdalraster",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     {
       "package": "ggsql",
@@ -1493,7 +1562,7 @@
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -1520,11 +1589,11 @@
       ]
     },
     {
-      "package": "terra",
+      "package": "pizzarr",
       "role": "interest",
-      "version": "1.9-67",
-      "published": "2026-12-17 08:00:02 UTC",
-      "repo": "rspatial/terra",
+      "version": "0.2.1",
+      "published": "2026-08-22 17:10:02 UTC",
+      "repo": "zarr-developers/pizzarr",
       "worst": "OK",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
@@ -1544,6 +1613,42 @@
       "universe": null,
       "universe_url": null,
       "conditions": []
+    },
+    {
+      "package": "terra",
+      "role": "interest",
+      "version": "1.9-67",
+      "published": "2026-12-17 08:00:02 UTC",
+      "repo": "rspatial/terra",
+      "worst": "NOTE",
+      "flavors": {
+        "r-devel-linux-x86_64-debian-clang": "OK",
+        "r-devel-linux-x86_64-debian-gcc": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
+        "r-devel-linux-x86_64-fedora-gcc": "OK",
+        "r-devel-windows-x86_64": "OK",
+        "r-patched-linux-x86_64": "OK",
+        "r-release-linux-x86_64": "OK",
+        "r-release-macos-arm64": "OK",
+        "r-release-macos-x86_64": "OK",
+        "r-release-windows-x86_64": "OK",
+        "r-oldrel-macos-arm64": "OK",
+        "r-oldrel-macos-x86_64": "OK",
+        "r-oldrel-windows-x86_64": "OK"
+      },
+      "universe": null,
+      "universe_url": null,
+      "conditions": [
+        {
+          "key": "terra|checks",
+          "package": "terra",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     {
       "package": "wk",
@@ -1665,11 +1770,11 @@
       "version": "0.1.1",
       "published": "2025-03-24 16:40:06 UTC",
       "repo": "hypertidy/geodist",
-      "worst": "OK",
+      "worst": "NOTE",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -1683,7 +1788,17 @@
       },
       "universe": null,
       "universe_url": null,
-      "conditions": []
+      "conditions": [
+        {
+          "key": "geodist|checks",
+          "package": "geodist",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     {
       "package": "mapscanner",
@@ -1691,11 +1806,11 @@
       "version": "0.1.1",
       "published": "2024-07-18 16:30:06 UTC",
       "repo": "ropensci/mapscanner",
-      "worst": "OK",
+      "worst": "NOTE",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -1709,7 +1824,17 @@
       },
       "universe": null,
       "universe_url": null,
-      "conditions": []
+      "conditions": [
+        {
+          "key": "mapscanner|checks",
+          "package": "mapscanner",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     {
       "package": "mapview",
@@ -1769,11 +1894,11 @@
       "version": "3.6-32",
       "published": "2025-03-28 08:10:02 UTC",
       "repo": "rspatial/raster",
-      "worst": "OK",
+      "worst": "NOTE",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -1787,7 +1912,17 @@
       },
       "universe": null,
       "universe_url": null,
-      "conditions": []
+      "conditions": [
+        {
+          "key": "raster|checks",
+          "package": "raster",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     {
       "package": "rgl",
@@ -1857,11 +1992,11 @@
       "version": "1.6-0.15",
       "published": "2025-04-14 08:50:02 UTC",
       "repo": "davidcsterratt/RTriangle",
-      "worst": "OK",
+      "worst": "NOTE",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -1875,7 +2010,17 @@
       },
       "universe": null,
       "universe_url": null,
-      "conditions": []
+      "conditions": [
+        {
+          "key": "RTriangle|checks",
+          "package": "RTriangle",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     {
       "package": "sf",
@@ -1919,11 +2064,11 @@
       "version": "0.4.5",
       "published": "2025-11-25 19:20:02 UTC",
       "repo": "dcooley/sfheaders",
-      "worst": "OK",
+      "worst": "NOTE",
       "flavors": {
         "r-devel-linux-x86_64-debian-clang": "OK",
         "r-devel-linux-x86_64-debian-gcc": "OK",
-        "r-devel-linux-x86_64-fedora-clang": "OK",
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
         "r-devel-linux-x86_64-fedora-gcc": "OK",
         "r-devel-windows-x86_64": "OK",
         "r-patched-linux-x86_64": "OK",
@@ -1937,7 +2082,17 @@
       },
       "universe": null,
       "universe_url": null,
-      "conditions": []
+      "conditions": [
+        {
+          "key": "sfheaders|checks",
+          "package": "sfheaders",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     {
       "package": "slippymath",
@@ -1951,9 +2106,9 @@
         "r-devel-linux-x86_64-debian-gcc": "ERROR",
         "r-devel-linux-x86_64-fedora-clang": "ERROR",
         "r-devel-linux-x86_64-fedora-gcc": "ERROR",
-        "r-devel-windows-x86_64": "OK",
-        "r-patched-linux-x86_64": "OK",
-        "r-release-linux-x86_64": "OK",
+        "r-devel-windows-x86_64": "ERROR",
+        "r-patched-linux-x86_64": "ERROR",
+        "r-release-linux-x86_64": "ERROR",
         "r-release-macos-arm64": "OK",
         "r-release-macos-x86_64": "OK",
         "r-release-windows-x86_64": "ERROR",
@@ -2017,6 +2172,34 @@
           "lifecycle": "observed",
           "issue": null,
           "first_seen": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "package": "spatialcluster",
+      "role": "contribute",
+      "version": "0.3.0",
+      "published": "2026-12-25 11:50:02 UTC",
+      "repo": "UrbanAnalyst/spatialcluster",
+      "worst": "NOTE",
+      "flavors": {
+        "r-devel-linux-x86_64-fedora-clang": "NOTE",
+        "r-devel-linux-x86_64-fedora-gcc": "NOTE",
+        "r-release-macos-arm64": "OK",
+        "r-release-macos-x86_64": "OK",
+        "r-oldrel-macos-x86_64": "OK"
+      },
+      "universe": null,
+      "universe_url": null,
+      "conditions": [
+        {
+          "key": "spatialcluster|checks",
+          "package": "spatialcluster",
+          "kind": "checks",
+          "status": "NOTE",
+          "lifecycle": "observed",
+          "issue": null,
+          "first_seen": "2026-12-25"
         }
       ]
     },
