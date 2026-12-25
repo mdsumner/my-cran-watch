@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20 21:29 UTC",
+  "checked": "2026-12-25 21:27 UTC",
   "packages": {
     "CCAMLRGIS": {
       "name": "r-ccamlrgis",
@@ -224,6 +224,12 @@
       "url": "https://github.com/conda-forge/r-palr-feedstock",
       "behind": false
     },
+    "pizzarr": {
+      "name": "r-pizzarr",
+      "version": "0.2.1",
+      "conda": null,
+      "prs": []
+    },
     "pkgstats": {
       "name": "r-pkgstats",
       "version": "0.2.5",
@@ -328,6 +334,12 @@
       "conda": "2.2_3",
       "url": "https://github.com/conda-forge/r-sp-feedstock",
       "behind": true
+    },
+    "spatialcluster": {
+      "name": "r-spatialcluster",
+      "version": "0.3.0",
+      "conda": null,
+      "prs": []
     },
     "spatstat.convert": {
       "name": "r-spatstat.convert",

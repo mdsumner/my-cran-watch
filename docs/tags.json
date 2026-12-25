@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20 01:27 UTC",
+  "checked": "2026-12-25 21:27 UTC",
   "packages": {
     "CCAMLRGIS": {
       "repo": "ccamlr/CCAMLRGIS",
@@ -263,6 +263,15 @@
       "newer": "v0.6.0",
       "tags": 5
     },
+    "pizzarr": {
+      "repo": "zarr-developers/pizzarr",
+      "version": "0.2.1",
+      "tag": "v0.2.1",
+      "url": "https://github.com/zarr-developers/pizzarr/releases/tag/v0.2.1",
+      "release": true,
+      "newer": "v0.2.2",
+      "tags": 7
+    },
     "pkgstats": {
       "repo": "ropensci-review-tools/pkgstats",
       "version": "0.2.5",
@@ -375,6 +384,13 @@
       "tag": null,
       "url": "https://github.com/edzer/sp/tags",
       "tags": 2
+    },
+    "spatialcluster": {
+      "repo": "UrbanAnalyst/spatialcluster",
+      "version": "0.3.0",
+      "tag": null,
+      "url": "https://github.com/UrbanAnalyst/spatialcluster/tags",
+      "tags": 0
     },
     "spbabel": {
       "repo": "mdsumner/spbabel",

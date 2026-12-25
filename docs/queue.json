@@ -1,7 +1,16 @@
 {
-  "changed": "2026-12-25 01:27 UTC",
+  "changed": "2026-12-25 21:27 UTC",
   "source": "https://cran.r-project.org/incoming/",
   "entries": [
+    {
+      "package": "pizzarr",
+      "version": "0.3.0",
+      "folder": "waiting",
+      "subfolder": "",
+      "modified": "2026-12-22 03:55",
+      "url": "https://cran.r-project.org/incoming/waiting/",
+      "first_seen": "2026-12-22 03:55"
+    },
     {
       "package": "tabularberg",
       "version": "0.2.0",
