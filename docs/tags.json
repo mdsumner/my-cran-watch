@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25 21:27 UTC",
+  "checked": "2026-12-27 21:26 UTC",
   "packages": {
     "CCAMLRGIS": {
       "repo": "ccamlr/CCAMLRGIS",
@@ -390,7 +390,7 @@
       "version": "0.3.0",
       "tag": null,
       "url": "https://github.com/UrbanAnalyst/spatialcluster/tags",
-      "tags": 0
+      "tags": 1
     },
     "spbabel": {
       "repo": "mdsumner/spbabel",
