@@ -56,7 +56,7 @@
     "checktor": 0
   },
   "graticule": {
-    "urlchecker": 1,
+    "urlchecker": 2,
     "checktor": 7
   },
   "grout": {
@@ -76,7 +76,7 @@
     "checktor": 4
   },
   "ozmaps": {
-    "urlchecker": 2,
+    "urlchecker": 3,
     "checktor": 0
   },
   "palr": {
@@ -132,7 +132,7 @@
     "checktor": 0
   },
   "tidync": {
-    "urlchecker": 0,
+    "urlchecker": 1,
     "checktor": 1
   },
   "tissot": {

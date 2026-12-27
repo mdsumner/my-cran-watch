@@ -1,11 +1,20 @@
 {
   "package": "tidync",
   "version": "0.5.0",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "sections": {
     "urlchecker": {
-      "summary": "all URLs ok",
-      "problems": []
+      "summary": "1 URL problem(s)",
+      "problems": [
+        {
+          "url": "https://code.mpimet.mpg.de/projects/cdo",
+          "status": "Error",
+          "message": "Timeout was reached [code.mpimet.mpg.de]:\nConnection timed out after 5002 milliseconds",
+          "new": "",
+          "from": "inst/doc/netcdf-with-tidync.html",
+          "_row": "https://code.mpimet.mpg.de/projects/cdo"
+        }
+      ]
     },
     "checktor": {
       "summary": "1 opinion, 1 policy",

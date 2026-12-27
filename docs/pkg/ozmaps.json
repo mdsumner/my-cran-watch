@@ -1,10 +1,10 @@
 {
   "package": "ozmaps",
   "version": "0.4.5",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "sections": {
     "urlchecker": {
-      "summary": "2 URL problem(s)",
+      "summary": "3 URL problem(s)",
       "problems": [
         {
           "url": "https://codecov.io/github/mdsumner/ozmaps?branch=master",
@@ -21,6 +21,14 @@
           "new": "https://app.travis-ci.com/mdsumner/ozmaps",
           "from": "README.md",
           "_row": "https://travis-ci.org/mdsumner/ozmaps"
+        },
+        {
+          "url": "https://www.abs.gov.au/",
+          "status": "503",
+          "message": "Service Unavailable",
+          "new": "",
+          "from": "DESCRIPTION",
+          "_row": "https://www.abs.gov.au/"
         }
       ]
     },
