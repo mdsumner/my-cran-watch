@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27 21:26 UTC",
+  "checked": "2026-12-28 21:27 UTC",
   "packages": {
     "CCAMLRGIS": {
       "repo": "ccamlr/CCAMLRGIS",
@@ -265,11 +265,9 @@
     },
     "pizzarr": {
       "repo": "zarr-developers/pizzarr",
-      "version": "0.2.1",
-      "tag": "v0.2.1",
-      "url": "https://github.com/zarr-developers/pizzarr/releases/tag/v0.2.1",
-      "release": true,
-      "newer": "v0.2.2",
+      "version": "0.3.0",
+      "tag": null,
+      "url": "https://github.com/zarr-developers/pizzarr/tags",
       "tags": 7
     },
     "pkgstats": {

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25 21:27 UTC",
+  "checked": "2026-12-28 21:27 UTC",
   "source": "https://cran.r-project.org/src/contrib/",
   "packages": {
     "CCAMLRGIS": {
@@ -143,8 +143,8 @@
       "published": "2026-08-05 07:30"
     },
     "pizzarr": {
-      "version": "0.2.1",
-      "published": "2026-08-22 19:10"
+      "version": "0.3.0",
+      "published": "2026-12-28 16:52"
     },
     "pkgstats": {
       "version": "0.2.5",
