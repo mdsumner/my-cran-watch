@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28 21:27 UTC",
+  "checked": "2026-12-31 21:27 UTC",
   "packages": {
     "CCAMLRGIS": {
       "name": "r-ccamlrgis",
@@ -239,16 +239,9 @@
     "quadmesh": {
       "name": "r-quadmesh",
       "version": "0.6.0",
-      "conda": null,
-      "prs": [
-        {
-          "number": 35618,
-          "url": "https://github.com/conda-forge/staged-recipes/pull/35618",
-          "user": "mdsumner",
-          "draft": false,
-          "created": "2026-11-13"
-        }
-      ]
+      "conda": "0.6.0",
+      "url": "https://github.com/conda-forge/r-quadmesh-feedstock",
+      "behind": false
     },
     "raster": {
       "name": "r-raster",
@@ -375,9 +368,9 @@
     "terra": {
       "name": "r-terra",
       "version": "1.9-67",
-      "conda": "1.9_50",
+      "conda": "1.9_67",
       "url": "https://github.com/conda-forge/r-terra-feedstock",
-      "behind": true
+      "behind": false
     },
     "textures": {
       "name": "r-textures",
