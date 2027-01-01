@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 19:18 UTC",
+  "generated": "2027-01-01 19:24 UTC",
   "repo": "mdsumner/my-cran-watch",
   "packages": [
     {
@@ -32,7 +32,7 @@
           "package": "PROJ",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         }
@@ -403,7 +403,7 @@
           "package": "dsn",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         }
@@ -439,7 +439,7 @@
           "package": "fasterize",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         },
@@ -1432,7 +1432,7 @@
           "package": "vaster",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         }
@@ -1546,7 +1546,7 @@
           "package": "gdalraster",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         }
@@ -1644,7 +1644,7 @@
           "package": "terra",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         }
@@ -1742,7 +1742,7 @@
           "package": "RTriangle",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         }
@@ -1830,7 +1830,7 @@
           "package": "geodist",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         }
@@ -1866,7 +1866,7 @@
           "package": "mapscanner",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         }
@@ -1954,7 +1954,7 @@
           "package": "raster",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         }
@@ -2088,7 +2088,7 @@
           "package": "sfheaders",
           "kind": "checks",
           "status": "NOTE",
-          "lifecycle": "observed",
+          "lifecycle": "active",
           "issue": null,
           "first_seen": "2026-12-25"
         }
@@ -2479,6 +2479,15 @@
       "lifecycle": "active",
       "issue": null,
       "first_seen": "2026-12-19"
+    },
+    {
+      "key": "gdal-r-ci#190|canary",
+      "package": "gdal-r-ci#190",
+      "kind": "canary",
+      "status": "CANARY",
+      "lifecycle": "active",
+      "issue": null,
+      "first_seen": "2027-01-01"
     }
   ]
 }
